@@ -166,7 +166,7 @@ Two scripts keep the raster set small and tight. Both walk the tree with `find`,
 >
 > [Strip.sh](https://github.com/CodeEditorLand/Asset/tree/Current/Maintain/Strip.sh) drops metadata and [Trim.sh](https://github.com/CodeEditorLand/Asset/tree/Current/Maintain/Trim.sh) crops whitespace, both in place and both requiring ImageMagick.
 
-## Contributing&#x2001;🤝
+## Contributing&#x2001;🫱🏻‍🫲🏿
 
 Read [CONTRIBUTING.md](https://github.com/CodeEditorLand/Asset/tree/Current/CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](https://github.com/CodeEditorLand/Asset/tree/Current/CODE_OF_CONDUCT.md) before opening a pull request. Released changes are recorded in [CHANGELOG.md](https://github.com/CodeEditorLand/Asset/tree/Current/CHANGELOG.md).
 
